@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.5] - 2026-11-23
+
+### ⬆️ Dependencies
+
+- **re2**: Bump from 1.27.1 to 1.27.2 (#78)
+- **tar**: Bump from 7.5.23 to 7.5.24 (#79)
+- **cross-spawn**: Bump from 7.0.6 to 7.1.2 (#80)
+- **minimatch**: Bump from 11.0.8 to 11.0.10 (#81)
+
 ## [2.1.4] - 2026-11-17
 
 ### ⬆️ Dependencies

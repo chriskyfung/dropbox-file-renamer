@@ -2,6 +2,18 @@
   "name": "dropbox-file-renamer",
   "version": "2.1.5",
   "description": "Batch rename multiple Dropbox files using Dropbox API V2",
+  "license": "GPL-3.0-or-later",
+  "author": "Chris K.Y. Fung <@chriskyfung> (<https://chriskyfung.github.io>)",
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "keywords": [
+    "dropbox",
+    "dropbox-api",
+    "renamer",
+    "rename-files"
+  ],
   "main": "index.js",
   "bin": {
     "dropbox-file-renamer": "./index.js"
@@ -17,17 +29,6 @@
     "test:re2": "jest re2",
     "open": "start https://www.dropbox.com/developers/apps"
   },
-  "keywords": [
-    "dropbox",
-    "dropbox-api",
-    "renamer",
-    "rename-files"
-  ],
-  "author": "Chris K.Y. Fung <@chriskyfung> (<https://chriskyfung.github.io>)",
-  "engines": {
-    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
-  },
-  "license": "GPL-3.0-or-later",
   "dependencies": {
     "commander": "^14.0.3",
     "dotenv": "^18.0.10",
@@ -37,13 +38,5 @@
   },
   "devDependencies": {
     "jest": "^30.5.2"
-  },
-  "overrides": {
-    "glob": "^11.1.0"
-  },
-  "allowScripts": {
-    "re2@1.26.1": true,
-    "unrs-resolver@1.11.1": true
-  },
-  "packageManager": "pnpm@12.21.0+sha512.66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0"
+  }
 }
